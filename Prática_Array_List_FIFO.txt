@@ -1,0 +1,48 @@
+PRÁTICA
+– Estrutura de Dados: 
+
+Fila
+com ArrayList (Java)
+
+Contexto (Problema Norteador)
+
+
+
+Uma instituição de
+ensino precisa organizar a ordem de atendimento dos alunos de um curso para
+entrega de documentos. O atendimento segue a estrutura Fila (FIFO).
+
+Objetivo da
+Atividade
+
+
+Desenvolver um
+programa em Java que utilize ArrayList para simular uma fila de alunos.
+
+
+Criar o seguinte Menu do Sistema
+1. Inserir aluno
+
+2. Atender aluno
+
+3. Mostrar quantidade
+
+4. Exibir fila
+
+5. Buscar
+posição do aluno
+
+6. Sair
+
+
+ 
+
+
+Regras Importantes
+
+
+A fila deve seguir o conceito FIFO
+Utilizar ArrayList
+Não utilizar classes personalizadas (sem objetos)
+Utilizar apenas String para armazenar nomes
+O programa deve continuar executando até o usuário escolher sair
